@@ -1,5 +1,6 @@
-<img src="https://media.tenor.com/hflrM6ZnKNkAAAAj/rick-roll-rick-astley.gif">
-
+<div align="center">
+  <img src="https://media.tenor.com/hflrM6ZnKNkAAAAj/rick-roll-rick-astley.gif">
+</div>
 <!--
 ### Hi there 👋
 
