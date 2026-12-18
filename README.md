@@ -1,21 +1,6 @@
-<p align="center">
-  <a target="_blank" href="https://yazdipour.com/">
-    <img src="https://img.shields.io/badge/my%20website-333333?style=for-the-badge&logo=sitepoint" />
-  </a>
-  <br>
-  <a target="_blank" href="http://yazdipour.github.io/cv/">
-    <img src="https://img.shields.io/badge/view-my Resume-orange?style=for-the-badge&logo=monogram" />
-  </a>
-  <br>
-<!--   <a target="_blank" href="http://yazdipour.github.io/notes/">
-    <img src="https://img.shields.io/badge/view-MY%20NOTEBOOK-7719AA?style=for-the-badge&logo=notion" alt="My notes" />
-  </a> -->
-</p>
-<p align="center">
-    <img src="https://media.tenor.com/bdHtTkZFGTIAAAAC/developers.gif" alt="Developers">
-</p>
+<img src="https://media.tenor.com/bdHtTkZFGTIAAAAC/developers.gif" width="100%" height="149" style="object-fit: cover; object-position: center;">
 
-<!-- <p align="center"><img width="50%" src="https://github-readme-stats.vercel.app/api?username=yazdipour&show_icons=true" /></p> -->
+
 <!--
 ### Hi there 👋
 
