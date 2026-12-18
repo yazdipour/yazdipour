@@ -1,5 +1,4 @@
-<img src="https://media.tenor.com/bdHtTkZFGTIAAAAC/developers.gif" width="100%" height="149" style="object-fit: cover; object-position: center;">
-
+<img src="https://media.tenor.com/hflrM6ZnKNkAAAAj/rick-roll-rick-astley.gif">
 
 <!--
 ### Hi there 👋
